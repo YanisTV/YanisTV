@@ -1,16 +1,31 @@
-## Hi there 👋
+# Salut, moi c'est Yanis 👋
 
-<!--
-**YanisTV/YanisTV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Développeur **Full-Stack** basé dans l'ile de France, avec un faible pour le **frontend** et la **les applications web**.
+Après un BTS SIO (SLAM) et un Bachelor Coordinateur de Projets Informatiques en alternance chez **Carrefour**,
+j'entre en **Mastère Ingénierie du Web à l'ESGI**.
 
-Here are some ideas to get you started:
+🎯 **Je recherche une alternance / stage à partir de janvier 2027** (rythme 1 semaine école / 3 semaines entreprise).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💼 Ce que j'ai fait
+- **Carrefour** (alternance, Assistant chef de projet IT) : conception de *StockRayon*, un outil de gestion de stock des rayons (MCD, SQL), et pilotage de projets en Agile/Scrum
+- **CYNA** : chef de projet et développeur sur une plateforme SaaS B2B de services cybersécurité (Spring Boot, Angular, MySQL)
+- **SIPEJ** (stage) : sécurisation d'un site d'inscription en crèche utilisé par 7 communes, après une attaque (refonte de la base, correction d'injections SQL)
+- **GSF Atlas** (stage) : base MySQL de 8 tables et formulaire VBA avec alertes mail automatiques
+
+### 🚀 Projets à voir ici
+| Projet | Description | Stack |
+|---|---|---|
+| [ShopList](https://github.com/YanisTV/projet) | App web mobile first de gestion de courses, réalisée en binôme | PHP · MySQL · JS |
+| [Queen Bee](https://github.com/YanisTV/queenbee_projet_training) | Mini-plateforme de détection d'incidents de sécurité (architecture en couches, tests) | Python |
+| [Librairie](https://github.com/YanisTV/Librairie) | Gestion de livres en ligne de commande, travail en branches et pull requests | Java |
+
+### 🛠️ Stack
+**Langages** : Java · PHP · TypeScript / JavaScript · Python · C# · HTML / CSS · SQL
+**Frameworks** : Spring Boot · Angular · Symfony · CodeIgniter
+**Outils** : Git / GitHub · Docker · MySQL · Jira · CI/CD
+**Sécurité** : OWASP · Burp Suite · Wireshark
+
+### 📫 Me contacter
+[LinkedIn]((https://www.linkedin.com/in/amandyanis/)) · [Portfolio](https://yanistv.github.io) · yanisamandpro@gmail.com
