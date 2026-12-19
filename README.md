@@ -1,6 +1,6 @@
 # Salut, moi c'est Yanis 👋
 
-Développeur **Full-Stack** basé dans l'ile de France, avec un faible pour le **frontend** et la **les applications web**.
+Développeur **Full-Stack** basé dans l'ile de France, avec un faible pour le **frontend** et **les applications web**.
 Après un BTS SIO (SLAM) et un Bachelor Coordinateur de Projets Informatiques en alternance chez **Carrefour**,
 j'entre en **Mastère Ingénierie du Web à l'ESGI**.
 
